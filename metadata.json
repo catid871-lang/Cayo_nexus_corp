@@ -1,0 +1,6 @@
+{
+  "name": "Cayo Nexus Corp",
+  "description": "Cayo Nexus Corp is an African technology and entrepreneurship group building digital products, intelligent systems and innovative solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
